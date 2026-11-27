@@ -27,6 +27,14 @@ Lightweight local admin activity & security audit log—tracks post deletions, p
 | Instant email alert on new Administrator account creation/promotion | — | Yes |
 | Priority Support | — | Yes |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub Admin Activity & Audit Log Lite WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Download the latest `forgehub-audit-log-free.zip` from [GitHub Releases](https://github.com/WpForgeHub/forgehub-audit-log/releases).
@@ -37,3 +45,11 @@ Lightweight local admin activity & security audit log—tracks post deletions, p
 
 - Product Page & Pro: https://wpforgehub.com/product/audit-log/
 - Support: support@wpforgehub.com
+
+---
+
+## 🔗 Links & Resources
+
+- **Plugin Page:** [https://wpforgehub.com/product/audit-log/](https://wpforgehub.com/product/audit-log/)
+- **Documentation & Help:** [wpforgehub.com/docs](https://wpforgehub.com/docs/)
+- **More Free WordPress Plugins:** [wpforgehub.com](https://wpforgehub.com/#products)
