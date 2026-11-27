@@ -1,0 +1,246 @@
+.wpfh-aal-wrap {
+	max-width: 1180px;
+	margin: 20px 20px 40px 0;
+	color: #0f172a;
+}
+
+.wpfh-aal-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: 16px;
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-radius: 10px;
+	padding: 20px 24px;
+	margin-bottom: 20px;
+}
+
+.wpfh-aal-header h1 {
+	margin: 0 0 6px;
+	padding: 0;
+	font-size: 22px;
+	line-height: 1.3;
+	color: #0f172a;
+}
+
+.wpfh-aal-subtitle {
+	margin: 0;
+	color: #334155;
+	font-size: 14px;
+}
+
+.wpfh-aal-badge {
+	display: inline-block;
+	padding: 6px 12px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.wpfh-aal-badge-free {
+	background: #f1f5f9;
+	color: #1e293b;
+	border: 1px solid #94a3b8;
+}
+
+.wpfh-aal-badge-pro {
+	background: #4c1d95;
+	color: #ffffff;
+}
+
+.wpfh-aal-kpis {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 14px;
+	margin-bottom: 20px;
+}
+
+.wpfh-aal-kpi {
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-radius: 10px;
+	padding: 16px 18px;
+}
+
+.wpfh-aal-kpi-label {
+	display: block;
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #475569;
+	margin-bottom: 6px;
+}
+
+.wpfh-aal-kpi-value {
+	font-size: 24px;
+	line-height: 1.2;
+	color: #0f172a;
+}
+
+.wpfh-aal-card {
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-radius: 10px;
+	padding: 20px 24px;
+	margin-bottom: 20px;
+}
+
+.wpfh-aal-card h2 {
+	margin: 0 0 14px;
+	font-size: 17px;
+	color: #0f172a;
+}
+
+.wpfh-aal-card-head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 14px;
+}
+
+.wpfh-aal-card-head h2 {
+	margin: 0;
+}
+
+.wpfh-aal-card-actions {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.wpfh-aal-inline-form {
+	display: inline-block;
+	margin: 0;
+}
+
+.wpfh-aal-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin-bottom: 14px;
+	padding: 12px;
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+	border-radius: 8px;
+}
+
+.wpfh-aal-table-wrap {
+	overflow-x: auto;
+}
+
+.wpfh-aal-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 13px;
+}
+
+.wpfh-aal-table th {
+	text-align: left;
+	padding: 10px 12px;
+	background: #f1f5f9;
+	color: #0f172a;
+	font-weight: 700;
+	border-bottom: 2px solid #cbd5e1;
+}
+
+.wpfh-aal-table td {
+	padding: 10px 12px;
+	border-bottom: 1px solid #e2e8f0;
+	color: #1e293b;
+	vertical-align: top;
+}
+
+.wpfh-aal-empty {
+	text-align: center;
+	color: #475569;
+	padding: 24px 12px !important;
+}
+
+.wpfh-aal-mono {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 12px;
+}
+
+.wpfh-aal-muted {
+	color: #475569;
+	font-size: 12px;
+}
+
+.wpfh-aal-pill {
+	display: inline-block;
+	padding: 3px 8px;
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 700;
+	background: #e2e8f0;
+	color: #0f172a;
+}
+
+.wpfh-aal-pill-post_deleted,
+.wpfh-aal-pill-plugin_deleted,
+.wpfh-aal-pill-admin_user_created,
+.wpfh-aal-pill-admin_role_granted {
+	background: #fee2e2;
+	color: #991b1b;
+}
+
+.wpfh-aal-pill-plugin_activated,
+.wpfh-aal-pill-user_login {
+	background: #dcfce7;
+	color: #166534;
+}
+
+.wpfh-aal-pill-post_trashed,
+.wpfh-aal-pill-plugin_deactivated,
+.wpfh-aal-pill-user_login_failed {
+	background: #fef3c7;
+	color: #92400e;
+}
+
+.wpfh-aal-pagination {
+	margin-top: 14px;
+	display: flex;
+	gap: 6px;
+	flex-wrap: wrap;
+}
+
+.wpfh-aal-checks label {
+	display: inline-block;
+	margin-bottom: 6px;
+	color: #0f172a;
+}
+
+.wpfh-aal-footer-note {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 12px;
+	background: #f8fafc;
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+	padding: 12px 16px;
+	font-size: 13px;
+	color: #334155;
+}
+
+.wpfh-aal-footer-note a {
+	color: #4c1d95;
+	font-weight: 700;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.wpfh-aal-footer-note a:hover {
+	text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+	.wpfh-aal-kpis {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
