@@ -109,7 +109,7 @@ final class WPFH_AAL_DB {
 		self::flush_cache();
 
 		if ( class_exists( 'WPFH_Review_Nudge' ) ) {
-			WPFH_Review_Nudge::increment_actions( 'wpfh_aal' );
+			WPFH_Review_Nudge::track_success( 'wpfh_aal' );
 		}
 
 		return $row_id;
